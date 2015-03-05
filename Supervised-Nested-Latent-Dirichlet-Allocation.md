@@ -1,5 +1,3 @@
-## Supervised Nested Latent Dirichlet Allocation (SNLDA)
-
 ### 1. Model Description
 TBD
 
